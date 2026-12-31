@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MyPetakom - Admin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styleprofile.css">
+</head>
+<style>
+   body {
+      margin: 0;
+      font-size: 13px;
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+    }
+
+    .content {
+      max-width: 650px;
+      margin: 100px auto 30px auto;
+      padding: 15px 20px;
+      background-color: #f9f9f9; /* Softer box color */
+      border-radius: 8px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      margin-bottom: 12px;
+      font-size: 16px;
+      color: #333;
+      text-align: center;
+    }
+
+    label {
+      display: block;
+      margin-top: 8px;
+      font-weight: 500;
+      font-size: 13px;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    input[type="file"],
+    select {
+      width: 100%;
+      padding: 4px 6px; /* Smaller padding */
+      margin-top: 3px;
+      font-size: 12px;
+      border-radius: 4px;
+      border: 1px solid #bbb;
+    }
+
+    .button-group {
+      margin-top: 18px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .btn {
+      padding: 5px 12px;
+      border: none;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .btn-update {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    .btn-cancel {
+      background-color: #f44336;
+      color: white;
+      text-decoration: none;
+      text-align: center;
+    }
+  </style>
+  </style>
+<body class="event">
+
+    <div class="sidebar">
+        <div class="logo-title">
+            <img src="../logopetakom.png" alt="Logo" class="logo-img">
+            <h2>MyPetakom</h2>
+        </div>
+
+        <ul>
+            <li><img src="../homeicon.png" class="icon"> Dashboard</li>
+
+            <li class="has-submenu">
+                <span onclick="toggleSubmenu(this)">
+                    <img src="../usericon.png" class="icon"> Accounts ▾
+                </span>
+                <ul class="submenu">
+                    <li><a href="#">Profile</a></li>
+                    <li><a href="#">Edit Profile</a></li>
+                </ul>
+            </li>
+			<li class="has-submenu">
+				<span onclick="toggleSubmenu(this)">
+					<img src="../eventicon.png" class="icon"> Event ▾
+				</span>
+				<ul class="submenu">
+					<li><a href="../createEvent.php">Create Event</a></li>
+					<li><a href="../viewevent.php">View Event</a></li>
+					<li><a href="../registereventcommittee.php">Register Event Committee</a></li>
+				</ul>
+			</li>
+            <li><img src="../meriticon.png" class="icon"> Merit</li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <div class="header">
+            <h2>Welcome, <?php echo htmlspecialchars($username) ?></h2>
+        </div>
+         
+  <div class="content">
+    <h2>Update Event</h2>
+
+    <form action="#" method="POST" enctype="multipart/form-data">
+      <label for="event_name">Event Name</label>
+      <input type="text" id="event_name" name="event_name" value="Annual Tech Talk" required>
+
+      <label for="event_date">Event Date</label>
+      <input type="date" id="event_date" name="event_date" value="2025-07-15" required>
+
+      <label for="location">Location</label>
+      <input type="text" id="location" name="location" value="DKP Auditorium" required>
+
+      <label for="latitude">Latitude</label>
+      <input type="text" id="latitude" name="latitude" value="1.5000" required>
+
+      <label for="longitude">Longitude</label>
+      <input type="text" id="longitude" name="longitude" value="103.6500" required>
+
+      <label for="status">Event Status</label>
+      <select id="status" name="status">
+        <option value="Pending">Pending</option>
+        <option value="Approved" selected>Approved</option>
+        <option value="Postponed">Postponed</option>
+        <option value="Cancelled">Cancelled</option>
+      </select>
+
+      <label for="approval_letter">Approval Letter (optional)</label>
+      <input type="file" id="approval_letter" name="approval_letter">
+
+      <div class="button-group">
+        <button type="submit" class="btn btn-update">Update</button>
+        <a href="../viewevent.php" class="btn btn-cancel">Cancel</a>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    function toggleSubmenu(element) {
+      const parent = element.closest('.has-submenu');
+      parent.classList.toggle('open');
+    
+
+    }
+    </script>
+
+</body>
+</html>

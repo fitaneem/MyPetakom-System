@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MyPetakom - Welcome</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styleprofile.css">
+
+</head>
+<body>
+	
+
+    <div class="sidebar">
+
+    <div class="logo-title">
+    <img src="../logopetakom.png" alt="Logo" class="logo-img" >
+    <h2>MyPetakom</h2>
+	</div>
+
+	<ul>
+    <li><img src="../homeicon.png" class="icon"> Dashboard</li>
+
+    <li class="has-submenu">
+    <span onclick="toggleSubmenu(this)">
+        <img src="../usericon.png" class="icon"> Accounts ▾
+    </span>
+    <ul class="submenu">
+        <li><a href="#">Profile</a></li>
+        <li><a href="#">Edit Profile</a></li>
+    </ul>
+</li>
+
+
+    <li><img src="../membershipicon.png" class="icon"> Membership</li>
+    <li><img src="../eventicon.png" class="icon"> Event</li>
+    <li class="has-submenu">
+    <span onclick="toggleSubmenu(this)">
+        <img src="../meriticon.png" class="icon"> Merit ▾
+    </span>
+    <ul class="submenu">
+        <li><a href="#">Claim Merit</a></li>
+        <li><a href="#">View Merit</a></li>
+    </ul>
+</li>
+
+</ul>
+
+
+</div>
+
+<div class="main">
+ <div class="header">
+           <h2> Welcome, <?php echo htmlspecialchars($username) ?></span></h2>
+           
+	</div>
+<script>
+function toggleSubmenu(element) {
+    const parent = element.closest('.has-submenu');
+    parent.classList.toggle('open');
+}
+
+</script>
+
+</body>
+</html>

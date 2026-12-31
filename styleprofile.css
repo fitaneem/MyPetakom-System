@@ -1,0 +1,245 @@
+/* ====== General Styles ====== */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    display: flex;
+}
+
+/* ====== Main Section ====== */
+.main {
+    flex-grow: 1;
+    background-color: #e7f0fa;
+    padding: 30px;
+}
+
+/* ====== Sidebar ====== */
+.sidebar {
+    width: 250px;
+    background-color: white;
+    padding: 20px;
+    border-right: 1px solid #ddd;
+    height: 100vh;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logo-img {
+    width: 70px;
+    height: 70px;
+    margin-right: 10px;
+}
+
+.sidebar h2 {
+    color: #3d5afe;
+    margin-bottom: 30px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 25px;
+    color: #888;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sidebar ul li.active,
+.sidebar ul li:hover {
+    color: #3d5afe;
+}
+
+.sidebar ul li.active {
+    background-color: #e7f0fa;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+/* ====== Submenu ====== */
+.has-submenu {
+    position: relative;
+    font-weight: 600;
+    color: #888;
+}
+
+.has-submenu.open {
+    color: #3d5afe;
+}
+
+.submenu {
+    display: none;
+    list-style: none;
+    padding-left: 15px;
+    margin-top: 20px;
+}
+
+.has-submenu.open .submenu {
+    display: block;
+}
+
+.submenu li {
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #666;
+}
+
+.submenu a {
+    text-decoration: none;
+    color: inherit;
+    padding-left: 50px;
+}
+
+/* ====== Header ====== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    width: 100%;
+    height: 80px;
+    margin: -30px 0 30px -30px;
+}
+
+.header h2 {
+    margin-left: 20px;
+    font-size: 20px;
+    margin-bottom: 5px;
+	color: #3d5afe;
+}
+
+.header .icons img {
+    width: 40px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+/* ====== Profile Form ====== */
+.profile-form {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+}
+
+.profile-form h3 {
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.profile-form input {
+    width: 90%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    border: none;
+    background-color: #dce7ff;
+    font-size: 14px;
+}
+
+.profile-form button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    border-radius: 15px;
+    width: 95%;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.profile-form button:hover {
+    background-color: #0056b3;
+}
+
+/* ===== Event Advisor Customization ===== */
+body.event .sidebar {
+    background-color: #ff8080; /* Soft red color */
+    border-right: 1px solid #c0392b; /* Slightly darker red for the border */
+}
+
+body.event .sidebar h2 {
+    color: #ffffff; /* White font for the title */
+}
+
+body.event .sidebar ul li {
+    color: #ffffff; /* White font for all list items in the admin sidebar */
+    font-weight: 600;
+	
+}
+
+body.event .sidebar ul li:hover {
+    color: #e60000; /* Change font color to a darker red when hovering */
+    background-color: transparent; /* No background color change on hover */
+}
+
+body.event .sidebar ul li.active {
+    color: #e60000; /* Maintain dark red color for active items */
+}
+
+
+/* ===== Event Advisor Header ===== */
+body.event .header {
+    background-color: #ff8080; /* Soft red background for the header */
+}
+
+body.event .header h2 {
+    color: #ffffff; /* White font color for the header */
+}
+
+
+
+
+/* ===== Admin Customization ===== */
+body.admin .sidebar {
+    background-color: #80b3ff; /* Soft blue color */
+    border-right: 1px solid #3385ff; /* Slightly darker blue for the border */
+}
+
+body.admin .sidebar h2 {
+    color: #ffffff; /* White font for the title */
+}
+
+body.admin .sidebar ul li {
+    color: #ffffff; /* White font for all list items in the admin sidebar */
+    font-weight: 600;
+}
+
+body.admin .sidebar ul li:hover {
+    color: #ffff4d; /* Change font color to yellow when hovering */
+    background-color: transparent; /* No background color change on hover */
+}
+
+body.admin .sidebar ul li.active {
+    color: #ffff4d; /* Maintain yellow color for active items */
+}
+
+
+/* ===== Admin Header ===== */
+body.admin .header {
+    background-color: #80b3ff; /* Soft blue background for the header */
+}
+
+body.admin .header h2 {
+    color: #ffffff; /* White font color for the header */
+}
